@@ -1,0 +1,8 @@
+{
+  "identifier": "solarisrael",
+  "name": "Solar Israel",
+  "version": "1.0.0",
+  "description": "Search Hebrew solar guides, estimate a solar system, and list visible Israeli solar companies. Read-only, no API key.",
+  "homepage": "https://github.com/ilan-builder/solarisrael-mcp",
+  "cloudEndpoint": "https://www.solarisrael.co/mcp"
+}
